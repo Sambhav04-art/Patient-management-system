@@ -1,0 +1,52 @@
+{
+  "P001": {
+    "name": "Aarav Sharma",
+    "city": "New Delhi",
+    "age": 29,
+    "gender": "Male",
+    "height": 178,
+    "weight": 72.5,
+    "bmi": 22.9,
+    "verdict": "fit"
+  },
+  "P002": {
+    "name": "Priya Patel",
+    "city": "Mumbai",
+    "age": 34,
+    "gender": "Female",
+    "height": 160,
+    "weight": 48.0,
+    "bmi": 18.8,
+    "verdict": "underweight"
+  },
+  "P003": {
+    "name": "Rohan Verma",
+    "city": "Bangalore",
+    "age": 42,
+    "gender": "Male",
+    "height": 172,
+    "weight": 91.0,
+    "bmi": 30.7,
+    "verdict": "obese"
+  },
+  "P004": {
+    "name": "Ananya Iyer",
+    "city": "Chennai",
+    "age": 27,
+    "gender": "Female",
+    "height": 165,
+    "weight": 68.0,
+    "bmi": 25.0,
+    "verdict": "overweight"
+  },
+  "P005": {
+    "name": "Vikram Singh",
+    "city": "Chandigarh",
+    "age": 51,
+    "gender": "Male",
+    "height": 180,
+    "weight": 79.0,
+    "bmi": 24.4,
+    "verdict": "fit"
+  }
+}
